@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "HackFest is moving to spring. New date and details to come. Rutgers–Newark.";
+  "HackFest is moving to the spring semester. New date and details to come. Rutgers–Newark.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -32,7 +32,7 @@ export default function SocialImage() {
           HackFest
         </div>
         <div style={{ display: "flex", fontSize: 38, marginTop: 24 }}>
-          We’re moving to spring.
+          We’re moving to the spring semester.
         </div>
         <div
           style={{

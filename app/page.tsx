@@ -16,7 +16,9 @@ export default function Home() {
       <main id="main" className="announcement-main container" tabIndex={-1}>
         <article className="announcement" aria-labelledby="announcement-heading">
           <p className="hero-kicker">NEW SEASON. SAME COMMUNITY.</p>
-          <h1 id="announcement-heading">HackFest is moving to <span>spring.</span></h1>
+          <h1 id="announcement-heading">
+            HackFest is moving to the <span>spring semester</span>
+          </h1>
           <div className="announcement-copy">
             <p>
               We’ve made the difficult decision to postpone HackFest to the spring
